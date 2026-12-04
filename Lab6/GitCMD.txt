@@ -1,0 +1,452 @@
+Artya@ArtyaPC MINGW64 /c/University/ВРПО/Lab6
+$ git version
+git version 2.55.0.windows.4
+
+Artya@ArtyaPC MINGW64 /c/University/ВРПО/Lab6
+$ git help
+usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]
+           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]
+           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]
+           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]
+           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]
+           <command> [<args>]
+
+These are common Git commands used in various situations:
+
+start a working area (see also: git help tutorial)
+   clone      Clone a repository into a new directory
+   init       Create an empty Git repository or reinitialize an existing one
+
+work on the current change (see also: git help everyday)
+   add        Add file contents to the index
+   mv         Move or rename a file, a directory, or a symlink
+   restore    Restore working tree files
+   rm         Remove files from the working tree and from the index
+
+examine the history and state (see also: git help revisions)
+   bisect     Use binary search to find the commit that introduced a bug
+   diff       Show changes between commits, commit and working tree, etc
+   grep       Print lines matching a pattern
+   log        Show commit logs
+   show       Show various types of objects
+   status     Show the working tree status
+
+grow, mark and tweak your common history
+   backfill   Download missing objects in a partial clone
+   branch     List, create, or delete branches
+   commit     Record changes to the repository
+   history    EXPERIMENTAL: Rewrite history
+   merge      Join two or more development histories together
+   rebase     Reapply commits on top of another base tip
+   reset      Set `HEAD` or the index to a known state
+   switch     Switch branches
+   tag        Create, list, delete or verify tags
+
+collaborate (see also: git help workflows)
+   fetch      Download objects and refs from another repository
+   pull       Fetch from and integrate with another repository or a local branch
+   push       Update remote refs along with associated objects
+
+'git help -a' and 'git help -g' list available subcommands and some
+concept guides. See 'git help <command>' or 'git help <concept>'
+to read about a specific subcommand or concept.
+See 'git help git' for an overview of the system.
+
+Artya@ArtyaPC MINGW64 /c/University/ВРПО/Lab6
+$ git init
+Initialized empty Git repository in C:/University/ВРПО/Lab6/.git/
+
+Artya@ArtyaPC MINGW64 /c/University/ВРПО/Lab6 (master)
+$ git config --global user.name "Артём Анищик"
+
+Artya@ArtyaPC MINGW64 /c/University/ВРПО/Lab6 (master)
+$ git config --global user.email artyom.anishchik@gmail.com
+
+Artya@ArtyaPC MINGW64 /c/University/ВРПО/Lab6 (master)
+$ git config --list
+diff.astextplain.textconv=astextplain
+filter.lfs.clean=git-lfs clean -- %f
+filter.lfs.smudge=git-lfs smudge -- %f
+filter.lfs.process=git-lfs filter-process
+filter.lfs.required=true
+http.sslbackend=schannel
+core.autocrlf=true
+core.fscache=true
+core.symlinks=false
+pull.rebase=false
+credential.helper=manager
+credential.https://dev.azure.com.usehttppath=true
+init.defaultbranch=master
+filter.lfs.clean=git-lfs clean -- %f
+filter.lfs.smudge=git-lfs smudge -- %f
+filter.lfs.process=git-lfs filter-process
+filter.lfs.required=true
+user.name=Артём Анищик
+user.email=artyom.anishchik@gmail.com
+core.repositoryformatversion=0
+core.filemode=false
+core.bare=false
+core.logallrefupdates=true
+core.symlinks=false
+core.ignorecase=true
+
+Artya@ArtyaPC MINGW64 /c/University/ВРПО/Lab6 (master)
+$ ^C
+
+Artya@ArtyaPC MINGW64 /c/University/ВРПО/Lab6 (master)
+$ git status
+On branch master
+
+No commits yet
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        Hello.txt
+        "\320\236\321\202\321\207\321\221\321\202.docx"
+
+nothing added to commit but untracked files present (use "git add" to track)
+
+Artya@ArtyaPC MINGW64 /c/University/ВРПО/Lab6 (master)
+$ git add
+Nothing specified, nothing added.
+hint: Maybe you wanted to say 'git add .'?
+hint: Disable this message with "git config set advice.addEmptyPathspec false"
+
+Artya@ArtyaPC MINGW64 /c/University/ВРПО/Lab6 (master)
+$ git add .
+
+Artya@ArtyaPC MINGW64 /c/University/ВРПО/Lab6 (master)
+$ git status
+On branch master
+
+No commits yet
+
+Changes to be committed:
+  (use "git rm --cached <file>..." to unstage)
+        new file:   Hello.txt
+        new file:   "\320\236\321\202\321\207\321\221\321\202.docx"
+
+
+Artya@ArtyaPC MINGW64 /c/University/ВРПО/Lab6 (master)
+$ git status
+On branch master
+
+No commits yet
+
+Changes to be committed:
+  (use "git rm --cached <file>..." to unstage)
+        new file:   Hello.txt
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Aborting commit due to empty commit message.
+
+Artya@ArtyaPC MINGW64 /c/University/ВРПО/Lab6 (master)
+$ git commit -m "TestCommitMessage"
+[master (root-commit) 2c18375] TestCommitMessage
+ 3 files changed, 1 insertion(+)
+ create mode 100644 Hello.txt
+ create mode 100644 Test.txt
+ create mode 100644 "\320\236\321\202\321\207\321\221\321\202.docx"
+
+Artya@ArtyaPC MINGW64 /c/University/ВРПО/Lab6 (master)
+$ git log
+commit 2c183759c14adcd1225184b7fef5b5a9db503236 (HEAD -> master)
+Author: Артём Анищик <artyom.anishchik@gmail.com>
+Date:   Fri Dec 4 22:21:21 2026 +0300
+
+    TestCommitMessage
+
+Artya@ArtyaPC MINGW64 /c/University/ВРПО/Lab6 (master)
+$ git log TestCommitMessage
+fatal: ambiguous argument 'TestCommitMessage': unknown revision or path not in the working tree.
+Use '--' to separate paths from revisions, like this:
+'git <command> [<revision>...] -- [<file>...]'
+
+Artya@ArtyaPC MINGW64 /c/University/ВРПО/Lab6 (master)
+$ git TestCommitMessage
+git: 'TestCommitMessage' is not a git command. See 'git --help'.
+
+Artya@ArtyaPC MINGW64 /c/University/ВРПО/Lab6 (master)
+$ git add .gitignore
+fatal: pathspec '.gitignore' did not match any files
+
+Artya@ArtyaPC MINGW64 /c/University/ВРПО/Lab6 (master)
+$ git add .gitignore
+
+Artya@ArtyaPC MINGW64 /c/University/ВРПО/Lab6 (master)
+$ git commit -m "Add .gitignore"
+[master b695d19] Add .gitignore
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 .gitignore
+
+Artya@ArtyaPC MINGW64 /c/University/ВРПО/Lab6 (master)
+$ git branch
+* master
+
+Artya@ArtyaPC MINGW64 /c/University/ВРПО/Lab6 (master)
+$ git branch Test
+
+Artya@ArtyaPC MINGW64 /c/University/ВРПО/Lab6 (master)
+$ git branch
+  Test
+* master
+
+Artya@ArtyaPC MINGW64 /c/University/ВРПО/Lab6 (master)
+$ git checkout Test
+Switched to branch 'Test'
+
+Artya@ArtyaPC MINGW64 /c/University/ВРПО/Lab6 (Test)
+$ git branch
+* Test
+  master
+
+Artya@ArtyaPC MINGW64 /c/University/ВРПО/Lab6 (Test)
+$ git add test.html
+
+Artya@ArtyaPC MINGW64 /c/University/ВРПО/Lab6 (Test)
+$ git commit -m "test.html added"
+[Test 00a69ba] test.html added
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 test.html
+
+Artya@ArtyaPC MINGW64 /c/University/ВРПО/Lab6 (Test)
+$ git status
+On branch Test
+nothing to commit, working tree clean
+
+Artya@ArtyaPC MINGW64 /c/University/ВРПО/Lab6 (Test)
+$ git log
+commit 00a69ba1c71dcfbce9207670844e664674f9ecc3 (HEAD -> Test)
+Author: Артём Анищик <artyom.anishchik@gmail.com>
+Date:   Fri Dec 4 22:25:09 2026 +0300
+
+    test.html added
+
+commit b695d199224a4805fbbb8a94be7226653e071370 (master)
+Author: Артём Анищик <artyom.anishchik@gmail.com>
+Date:   Fri Dec 4 22:23:26 2026 +0300
+
+    Add .gitignore
+
+commit 2c183759c14adcd1225184b7fef5b5a9db503236
+Author: Артём Анищик <artyom.anishchik@gmail.com>
+Date:   Fri Dec 4 22:21:21 2026 +0300
+
+    TestCommitMessage
+
+Artya@ArtyaPC MINGW64 /c/University/ВРПО/Lab6 (Test)
+$ git branch
+* Test
+  master
+
+Artya@ArtyaPC MINGW64 /c/University/ВРПО/Lab6 (Test)
+$ git checkout master
+Switched to branch 'master'
+
+Artya@ArtyaPC MINGW64 /c/University/ВРПО/Lab6 (master)
+$ git merge Test
+Updating b695d19..00a69ba
+Fast-forward
+ test.html | 0
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 test.html
+
+Artya@ArtyaPC MINGW64 /c/University/ВРПО/Lab6 (master)
+$ git branch
+  Test
+* master
+
+Artya@ArtyaPC MINGW64 /c/University/ВРПО/Lab6 (master)
+$ git add test.html
+
+Artya@ArtyaPC MINGW64 /c/University/ВРПО/Lab6 (master)
+$ git status
+On branch master
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        modified:   test.html
+
+
+Artya@ArtyaPC MINGW64 /c/University/ВРПО/Lab6 (master)
+$ git checkout Test
+M       test.html
+Switched to branch 'Test'
+
+Artya@ArtyaPC MINGW64 /c/University/ВРПО/Lab6 (Test)
+$ git status
+On branch Test
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        modified:   test.html
+
+
+Artya@ArtyaPC MINGW64 /c/University/ВРПО/Lab6 (Test)
+$ git checkout master
+M       test.html
+Switched to branch 'master'
+
+Artya@ArtyaPC MINGW64 /c/University/ВРПО/Lab6 (master)
+$ git commit -m "Master html"
+[master 91709da] Master html
+ 1 file changed, 1 insertion(+)
+
+Artya@ArtyaPC MINGW64 /c/University/ВРПО/Lab6 (master)
+$ git checkout Test
+Switched to branch 'Test'
+
+Artya@ArtyaPC MINGW64 /c/University/ВРПО/Lab6 (Test)
+$ git status
+On branch Test
+nothing to commit, working tree clean
+
+Artya@ArtyaPC MINGW64 /c/University/ВРПО/Lab6 (Test)
+$ git add test.html
+
+Artya@ArtyaPC MINGW64 /c/University/ВРПО/Lab6 (Test)
+$ git add test.html
+
+Artya@ArtyaPC MINGW64 /c/University/ВРПО/Lab6 (Test)
+$ git commit -m "Test html"
+[Test 0bcb0ff] Test html
+ 1 file changed, 1 insertion(+)
+
+Artya@ArtyaPC MINGW64 /c/University/ВРПО/Lab6 (Test)
+$ git merge master
+Auto-merging test.html
+CONFLICT (content): Merge conflict in test.html
+Automatic merge failed; fix conflicts and then commit the result.
+
+Artya@ArtyaPC MINGW64 /c/University/ВРПО/Lab6 (Test|MERGING)
+$ git merge master
+error: Merging is not possible because you have unmerged files.
+hint: Fix them up in the work tree, and then use 'git add/rm <file>'
+hint: as appropriate to mark resolution and make a commit.
+fatal: Exiting because of an unresolved conflict.
+
+Artya@ArtyaPC MINGW64 /c/University/ВРПО/Lab6 (Test|MERGING)
+$ git add test.html
+
+Artya@ArtyaPC MINGW64 /c/University/ВРПО/Lab6 (Test|MERGING)
+$ git commit -m "Test html"
+[Test a644535] Test html
+
+Artya@ArtyaPC MINGW64 /c/University/ВРПО/Lab6 (Test)
+$ git merge master
+Already up to date.
+
+Artya@ArtyaPC MINGW64 /c/University/ВРПО/Lab6 (Test)
+$ git checkout master
+Switched to branch 'master'
+
+Artya@ArtyaPC MINGW64 /c/University/ВРПО/Lab6 (master)
+$ git merge test
+Updating 91709da..a644535
+Fast-forward
+ test.html | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+Artya@ArtyaPC MINGW64 /c/University/ВРПО/Lab6 (master)
+$ git branch
+  Test
+* master
+
+Artya@ArtyaPC MINGW64 /c/University/ВРПО/Lab6 (master)
+$ git branch -d Test
+Deleted branch Test (was a644535).
+
+Artya@ArtyaPC MINGW64 /c/University/ВРПО/Lab6 (master)
+$ git branch
+* master
+
+Artya@ArtyaPC MINGW64 /c/University/ВРПО/Lab6 (master)
+$
+
+
+
+
